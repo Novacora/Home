@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080f2b">
+  <meta name="description" content="Explore industry thermal challenges and NOVACORA's FOPLP + TSC solution.">
+  <title data-i18n="pageTitle">Novacora Solution | NOVACORA</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="solution.js" defer></script>
+</head>
+<body>
+  <main class="technology-story solution-story" id="main">
+    <div class="language-control">
+      <label class="sr-only" for="language" data-i18n="languageLabel">Language</label>
+      <select id="language" name="language" aria-label="Language" data-i18n-aria="languageLabel">
+        <option value="en" lang="en">English</option>
+        <option value="zh-Hans" lang="zh-Hans">中文</option>
+        <option value="ja" lang="ja">日本語</option>
+        <option value="ko" lang="ko">한국어</option>
+        <option value="zh-Hant" lang="zh-Hant">繁體</option>
+      </select>
+    </div>
+    <header class="section-heading">
+      <p class="eyebrow" data-i18n="eyebrow">INDUSTRY CHALLENGES &amp; NOVACORA'S SOLUTION</p>
+      <h1 data-i18n="pageHeading">Novacora Solution</h1>
+      <p class="lead" data-i18n="pageLead">Rethinking power packaging to make thermal design part of the system, not an afterthought.</p>
+    </header>
+
+    <section class="story-intro" aria-label="Industry challenge" data-i18n-aria="challengeLabel">
+      <p data-i18n="challengeStory1">As modern electronics ask for more power in less space, heat becomes one of the hardest limits to overcome. Traditional designs often combine discrete components with external heat sinks. The result can be a bulky footprint, added cost, difficult thermal design, and electrical parasitics that constrain efficiency and performance.</p>
+      <p data-i18n="challengeStory2">Even advanced system-in-package, 2.5D, and 3D approaches face a demanding trade-off: delivering high current while keeping thermal resistance low. Across data centers, flight systems, chargers, and wireless power, the same challenge appears in different forms—too much heat concentrated in too little space.</p>
+    </section>
+
+    <figure class="story-poster story-illustration">
+      <img src="assets/images/technology-heatsink-vs-foplp-thermal-comparison.jpeg" alt="Comparison of conventional heat-sink packaging and FOPLP with top-side cooling" data-i18n-alt="thermalImageAlt" loading="lazy">
+      <figcaption data-i18n="thermalImageCaption">A conceptual comparison of conventional heat-sink packaging and an integrated FOPLP + TSC approach.</figcaption>
+    </figure>
+
+    <section class="story-section" aria-labelledby="applications-title">
+      <h2 id="applications-title" data-i18n="applicationsTitle">The challenge changes with every application</h2>
+      <p data-i18n="applicationsIntro">The thermal bottleneck is shared, but its impact depends on what each system must do.</p>
+      <div class="story-beats">
+        <article class="block story-beat">
+          <h3 data-i18n="aiTitle">AI servers and GPU voltage regulation</h3>
+          <p data-i18n="aiText">High thermal resistance and large PCB area make GPU power delivery harder to integrate. Complex system-level heat removal can also increase energy consumption, working against data centers' need for high compute with lower power use.</p>
+        </article>
+        <article class="block story-beat">
+          <h3 data-i18n="uavTitle">UAV motor drives</h3>
+          <p data-i18n="uavText">Flight systems place severe limits on weight, volume, and heat. Discrete solutions often rely on bulky external structures, consuming space and mass while constraining endurance, power density, and confidence under long-duration or high-load flight.</p>
+        </article>
+        <article class="block story-beat">
+          <h3 data-i18n="chargerTitle">High-power fast chargers</h3>
+          <p data-i18n="chargerText">Above 100 W, synchronous rectification must handle high current in a compact enclosure. Traditional packages can run hot, require substantial PCB area, and complicate thermal design—making charger miniaturization, efficiency, and reliability more difficult.</p>
+        </article>
+        <article class="block story-beat">
+          <h3 data-i18n="wirelessTitle">Wireless chargers and DC converters</h3>
+          <p data-i18n="wirelessText">Heat concentrated in a small area can drive efficiency losses. Conventional packaging struggles to combine a small volume with effective thermal management, limiting thin form factors and higher power output.</p>
+        </article>
+      </div>
+      <p class="story-bridge" data-i18n="bridgeText">Different products, one underlying need: move heat efficiently without giving back the space and integration that modern systems demand.</p>
+    </section>
+
+    <figure class="story-poster story-illustration">
+      <img src="assets/images/applications-power-solutions-overview.jpeg" alt="Overview of power solution applications including computing, charging, and mobility" data-i18n-alt="applicationsImageAlt" loading="lazy">
+      <figcaption data-i18n="applicationsImageCaption">The same packaging and thermal challenge appears across a broad range of power applications.</figcaption>
+    </figure>
+
+    <section class="story-section" aria-labelledby="breakthrough-title">
+      <h2 id="breakthrough-title" data-i18n="breakthroughTitle">The NOVACORA breakthrough</h2>
+      <p data-i18n="breakthroughText1">NOVACORA's patented FOPLP + TSC architecture makes heat distribution part of the three-dimensional system design. Instead of relying on a bulky standalone heat sink, it integrates a low-thermal-resistance path at the top of the package, bringing heat away from the device and toward the system's cooling interface.</p>
+      <p data-i18n="breakthroughText2">Panel-level reconstruction brings the package architecture and thermal distribution together as one design approach. This integration is intended to help teams address thermal and space constraints across applications—from GPU voltage regulation and UAV drives to fast chargers, wireless charging, and DC conversion.</p>
+      <p class="image-note" data-i18n="qualification">Illustrations are conceptual and are not measured thermal results. System outcomes depend on the device, cooling solution, operating conditions, and implementation.</p>
+    </section>
+
+    <div class="story-actions">
+      <a class="button button-primary" href="index.html" data-i18n="backHome">← Back to Home</a>
+    </div>
+  </main>
+</body>
+</html>

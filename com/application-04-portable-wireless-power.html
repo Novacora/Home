@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080f2b">
+  <meta name="description" content="Typical power-device IC parameter ranges for portable power and wireless DC conversion.">
+  <title data-i18n="portablePageTitle">Portable &amp; Wireless Power IC | NOVACORA</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="application-pages.js" defer></script>
+</head>
+<body>
+  <main class="technology-story application-detail" id="main">
+    <div class="language-control">
+      <label class="sr-only" for="language" data-i18n="languageLabel">Language</label>
+      <select id="language" name="language" aria-label="Language" data-i18n-aria="languageLabel">
+        <option value="en" lang="en">English</option><option value="zh-Hans" lang="zh-Hans">中文</option>
+        <option value="ja" lang="ja">日本語</option><option value="ko" lang="ko">한국어</option>
+        <option value="zh-Hant" lang="zh-Hant">繁體</option>
+      </select>
+    </div>
+    <header class="section-heading">
+      <p class="eyebrow"><span>04</span> <span data-i18n="pageEyebrow">TYPICAL POWER DEVICE IC SPECIFICATIONS</span></p>
+      <h1 data-i18n="portableTitle">Portable Power &amp; Wireless DC-DC Solutions — DC Conversion</h1>
+      <p class="lead" data-i18n="portableLead">Low-to-medium-voltage conversion for thin, space-constrained portable and wireless power systems.</p>
+    </header>
+
+    <section class="story-section" aria-label="Solution overview" data-i18n-aria="solutionOverviewLabel">
+      <div class="story-beats">
+        <article class="block story-beat">
+          <h3 data-i18n="solutionApproachHeading">FOPLP + TSC solution approach</h3>
+          <p data-i18n="portableApproach">Panel-level reconstruction combines compact packaging with a top-integrated heat path. Integrating the thermal path into the package and system cooling can significantly reduce or eliminate the need for discrete heat sinks. Final thermal solution depends on power level, ambient conditions, and system cooling method (air / liquid / cold plate). The design also targets miniaturization, low thermal resistance, uniform heat distribution, and conversion efficiency.</p>
+        </article>
+        <article class="block story-beat">
+          <h3 data-i18n="applicationRangeHeading">Application range</h3>
+          <p data-i18n="portableRange">Wireless chargers, portable power supplies, DC-conversion modules, consumer-electronics power management, and portable-device DC conversion.</p>
+        </article>
+        <article class="block story-beat">
+          <h3 data-i18n="commonDeviceTypesHeading">Common device types</h3>
+          <p data-i18n="portableDevices">Si MOSFET and GaN HEMT; SiC may be used for higher-voltage intermediate stages.</p>
+        </article>
+      </div>
+    </section>
+
+    <figure class="story-poster story-illustration">
+      <img src="assets/images/applications-04-04.jpeg" alt="Portable and wireless power DC conversion application diagram" data-i18n-alt="portableDiagramAlt" loading="lazy">
+      <figcaption data-i18n="portableDiagramCaption">Portable and wireless power DC-conversion application diagram.</figcaption>
+    </figure>
+
+    <section class="story-section" aria-labelledby="specifications-title">
+      <h2 id="specifications-title" data-i18n="specificationsTitle">Typical / General Application Main Power Device IC Parameter Ranges</h2>
+      <p data-i18n="specificationNote">The ranges below are typical application guidance from the supplied reference, not guaranteed specifications for a specific product or SKU.</p>
+      <div class="application-spec-wrap">
+        <table class="application-spec-table">
+          <thead><tr><th scope="col" data-i18n="parameterHeading">Parameter</th><th scope="col" data-i18n="typicalRangeHeading">Typical range / notes</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" data-i18n="voltageParameter">Vds rating</th><td>20–60 V</td></tr>
+            <tr><th scope="row" data-i18n="currentParameter">Continuous current</th><td>5–30 A</td></tr>
+            <tr><th scope="row" data-i18n="resistanceParameter">Rds(on)</th><td>2–10 mΩ</td></tr>
+            <tr><th scope="row" data-i18n="frequencyParameter">Switching frequency</th><td>200 kHz–1 MHz+</td></tr>
+            <tr><th scope="row" data-i18n="junctionParameter">Junction temperature</th><td data-i18n="junctionRating">Junction temperature rating up to 150–175°C (device- and material-dependent; SiC/GaN typically support higher continuous operation than standard Si)</td></tr>
+            <tr><th scope="row" data-i18n="deviceTypesParameter">Common device types</th><td>Si MOSFET, GaN HEMT</td></tr>
+            <tr><th scope="row" data-i18n="intermediateStageParameter">Higher-voltage intermediate stage</th><td data-i18n="sicIntermediate">SiC available</td></tr>
+            <tr><th scope="row" data-i18n="designFocusParameter">Design focus</th><td data-i18n="portableDesignFocus">Ultra-thin form factor, low power loss, and efficient conversion under space and thermal constraints.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="story-beats application-spec-blocks">
+      <article class="block story-beat">
+        <h3 data-i18n="customizationHeading">Customizable parameters</h3>
+        <p data-i18n="portableCustomization">MOSFET and GaN configurations can be tailored for high-efficiency DC conversion and low power consumption. Chip size, thermal resistance, and electrical parameters can be adjusted for output-power and space constraints.</p>
+      </article>
+      <article class="block story-beat">
+        <h3 data-i18n="systemBenefitsHeading">System benefits</h3>
+        <p data-i18n="portableBenefits">The design supports thin portable power banks and mobile power hardware with efficient conversion in space-constrained layouts. These are design objectives, not guaranteed specifications; actual results depend on system design and operating conditions.</p>
+      </article>
+    </section>
+    <div class="story-actions">
+      <a class="button button-primary" href="index.html" data-i18n="backHome">← Back to Home</a>
+      <a class="button button-primary" href="application-01-ai-data-center.html" data-i18n="nextIc">Next IC →</a>
+    </div>
+  </main>
+</body>
+</html>
